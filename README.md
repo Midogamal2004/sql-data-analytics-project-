@@ -65,7 +65,7 @@ The analysis is based on three datasets:
 ## 🛠️ Technical Skills & Tools
 
 - **Database:** Microsoft SQL Server
-- **Language:** T-SQL
+- **Language:** SQL
 - **Query Techniques:** Joins, CTEs, Subqueries, Window Functions
 - **Analysis:** Aggregations, KPIs, Time-Based Analysis, Cumulative Analysis
 - **Business Analysis:** Product Performance, Customer Segmentation, Geographic Analysis
